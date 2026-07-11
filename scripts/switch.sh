@@ -47,7 +47,7 @@
 #     vllm/dual4-dflash     262K + FP16 + DFlash N=5 + 2 streams + vision (4× 3090 code)
 #     (NVLink is auto-detected at boot by every dual compose — no separate
 #      nvlink-* variant. Force it with NVLINK_MODE=force_on if auto-detect misses.)
-#     vllm/gemma-31b-dual       Gemma-4-31B dual default — ~224K + bf16 KV + vision, stock v0.24.0 (overlay-free) ⭐
+#     vllm/gemma-31b-dual       Gemma-4-31B dual default — ~224K + bf16 KV + vision, stock v0.25.0 (overlay-free) ⭐
 #       (the v0.22.0 gemma-int8-mtp / gemma-bf16-mtp / qat-w4a16 duals are DEPRECATED — see --list --all)
 #     (other Qwen dual variants — dflash / tq3 / bf16 / int8 — were deprecated
 #      2026-05-31; see `switch.sh --list --all`.)

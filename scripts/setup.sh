@@ -696,7 +696,7 @@ case "${MODEL_NAME}" in
     SAMPLE_PORT="8030"
     SAMPLE_MODEL_NAME="gemma-4-31b"
     NEXT_STEPS_NOTE="Available variants:
-  bash scripts/switch.sh vllm/gemma-31b-dual        # bf16 KV, TP=2, port 8032 (dual-card, v0.24.0 overlay-free)
+  bash scripts/switch.sh vllm/gemma-31b-dual        # bf16 KV, TP=2, port 8032 (dual-card, v0.25.0 overlay-free)
   bash scripts/switch.sh beellama/gemma-dflash # DFlash, single-card default, port 8061"
     ;;
   gemma-4-26b-a4b)
